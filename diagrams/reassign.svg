@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-labelledby="title desc">
+<title id="title">Reassignment creates two grants</title><desc id="desc">Input zero requests outputs zero and one. Input one requests only output zero. Match input zero to output one, and input one to output zero.</desc>
+<rect width="720" height="230" rx="15" fill="#edf6ff"/>
+<g font-family="system-ui,sans-serif" fill="#143855">
+<text x="24" y="33" font-size="19" font-weight="bold">Use an augmenting path to free output 0</text>
+<text x="24" y="89" font-size="17">Input 0</text><text x="24" y="162" font-size="17">Input 1</text>
+<text x="609" y="89" font-size="17">Output 0</text><text x="609" y="162" font-size="17">Output 1</text>
+<path d="M108 84H588" fill="none" stroke="#747f87" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M108 84C280 84 422 156 588 156 M108 156C280 156 422 84 588 84" fill="none" stroke="#00776c" stroke-width="4"/>
+<text x="24" y="208" font-size="14">Dashed = released greedy edge. Solid = the two selected edges.</text>
+</g></svg>

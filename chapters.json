@@ -1,0 +1,147 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. What an interconnect buys",
+    "file": "chapters/01-why-build-an-interconnect.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "2. Design a small fabric end to end",
+    "file": "chapters/02-small-network-design.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "3. Read a topology as a graph and a floorplan",
+    "file": "chapters/03-reading-topology.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "4. Trade paths for cheap stages",
+    "file": "chapters/04-butterfly-fabrics.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "5. Lay out short links and reason about wraparound",
+    "file": "chapters/05-mesh-and-torus.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "6. Guarantee simultaneous connections",
+    "file": "chapters/06-nonblocking-fabrics.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "7. Split a wide fabric without hiding its bottlenecks",
+    "file": "chapters/07-slicing-the-fabric.md",
+    "part": "Topologies"
+  },
+  {
+    "title": "8. How packets choose paths",
+    "file": "chapters/08-routing-basics.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "9. Spread load without reading congestion",
+    "file": "chapters/09-oblivious-routing.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "10. Adapt routes to resource pressure",
+    "file": "chapters/10-adaptive-routing.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "11. Turn a path rule into router logic",
+    "file": "chapters/11-routing-mechanics.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "12. Account for interconnect resources",
+    "file": "chapters/12-flow-control-basics.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "13. Buffer, signal space, and schedule flits",
+    "file": "chapters/13-buffered-flow-control.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "14. Keeping packets moving",
+    "file": "chapters/14-progress.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "15. Defining and delivering service",
+    "file": "chapters/15-service.md",
+    "part": "Routing and flow control"
+  },
+  {
+    "title": "16. Organizing the router pipeline",
+    "file": "chapters/16-router-pipeline.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "17. Building storage and switching datapaths",
+    "file": "chapters/17-datapaths.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "18. Deciding who wins one resource",
+    "file": "chapters/18-arbitration.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "19. Allocating many resources in parallel",
+    "file": "chapters/19-matching.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "20. Connecting endpoints to a fabric",
+    "file": "chapters/20-interface-boundaries.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "21. Keeping faults local",
+    "file": "chapters/21-error-control.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "22. Sharing one bus",
+    "file": "chapters/22-shared-buses.md",
+    "part": "Hardware and interfaces"
+  },
+  {
+    "title": "23. Measuring and modeling a fabric",
+    "file": "chapters/23-evaluating-performance.md",
+    "part": "Analysis and simulation"
+  },
+  {
+    "title": "24. Building a useful fabric simulator",
+    "file": "chapters/24-simulation-practice.md",
+    "part": "Analysis and simulation"
+  },
+  {
+    "title": "25. Interpreting comparative experiments",
+    "file": "chapters/25-interpreting-experiments.md",
+    "part": "Analysis and simulation"
+  },
+  {
+    "title": "Appendix A. Notation and units",
+    "file": "chapters/appendix-a-notation.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix B. Terms that are easy to confuse",
+    "file": "chapters/appendix-b-glossary.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix C. Using a network simulator as a controlled experiment",
+    "file": "chapters/appendix-c-simulation.md",
+    "part": "Appendices"
+  }
+]
